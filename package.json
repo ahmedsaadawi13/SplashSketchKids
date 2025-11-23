@@ -1,0 +1,29 @@
+{
+  "name": "splash-sketch-kids",
+  "version": "1.0.0",
+  "description": "Multi-tenant SaaS platform for kids drawing and creativity",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend",
+    "shared"
+  ],
+  "scripts": {
+    "install:all": "npm install && npm install --workspace=backend && npm install --workspace=frontend",
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "build:backend": "npm run build --workspace=backend",
+    "build:frontend": "npm run build --workspace=frontend",
+    "test": "npm test --workspaces",
+    "clean": "rm -rf node_modules backend/node_modules frontend/node_modules shared/node_modules"
+  },
+  "keywords": [
+    "kids",
+    "drawing",
+    "saas",
+    "multi-tenant",
+    "education"
+  ],
+  "author": "SplashSketchKids Team",
+  "license": "MIT"
+}
