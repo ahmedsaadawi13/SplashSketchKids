@@ -104,7 +104,7 @@ splash-sketch-kids/
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/splash-sketch-kids.git
+git clone https://github.com/ahmedsaadawi13/splash-sketch-kids.git
 cd splash-sketch-kids
 
 # Start all services
@@ -415,7 +415,7 @@ MIT License - see LICENSE file for details.
 
 For questions or issues:
 - Open an issue on GitHub
-- Contact: support@splashsketch.com (demo)
+- Contact: ahmed.sha3ban13@gmail.com
 
 ---
 
